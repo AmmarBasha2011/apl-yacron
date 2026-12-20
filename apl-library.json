@@ -1,0 +1,20 @@
+{
+  "name": "yacron",
+  "package": "yacron",
+  "version": "1.0.0",
+  "title": "مكتبة yacron للغة APL",
+  "description": "مكتبة yacron للغة APL. كلمات عربية للغة APL تلف حزمة yacron.",
+  "entry": "yacron_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "yacron"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "yacron"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-yacron"
+}
