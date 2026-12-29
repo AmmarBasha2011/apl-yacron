@@ -1,3 +1,5 @@
+Last updated: 2026-12-20
+
 # مكتبة yacron للغة APL
 
 مكتبة yacron للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `yacron`.
